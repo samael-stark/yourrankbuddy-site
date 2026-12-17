@@ -26,7 +26,7 @@ export function Services() {
               <span className="svc__icon">
                 <FIcon aria-hidden="true" />
               </span>
-              <span className="chip chip--mustard">Core specialty</span>
+              <span className="chip chip--mustard">What I’m known for</span>
             </div>
             <h3>{featured.title}</h3>
             <p>{featured.body}</p>

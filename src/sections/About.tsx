@@ -18,7 +18,7 @@ export function About() {
               <img src="/images/abdul-wahab-160.webp" alt="Abdul Wahab, founder of YourRankBuddy" width={96} height={96} loading="lazy" decoding="async" />
               <p>
                 <strong>Abdul Wahab</strong>
-                <span>Legal SEO specialist & content strategist</span>
+                <span>SEO content writer & strategist</span>
               </p>
             </div>
             <dl>
@@ -28,11 +28,11 @@ export function About() {
               </div>
               <div>
                 <dt>Core specialty</dt>
-                <dd>Legal SEO for US law firms</dd>
+                <dd>SEO content writing & strategy</dd>
               </div>
               <div>
                 <dt>Also</dt>
-                <dd>SaaS & local service SEO</dd>
+                <dd>On-page SEO & AI search</dd>
               </div>
               <div>
                 <dt>Works</dt>
@@ -48,14 +48,14 @@ export function About() {
             you never meet.
           </p>
           <p className="reveal">
-            For seven years I’ve planned, written and optimized SEO content in agency and freelance roles, and most of that time has been
-            spent in legal search. I write family law content for one of the largest family law firms in Texas, I’ve written bankruptcy
-            content for a Bay Area practice, and I currently lead content strategy at Cirqley, an agency whose clients include personal
-            injury firms.
+            For seven years I’ve planned, written and optimized SEO content in agency and freelance roles — 142 projects on Upwork alone.
+            I’ve written the pages that rank first for a marine service company, an ecommerce brand and a B2B agency, and a guide that Google’s
+            AI Overview cites by name for a SaaS tool. Today I lead content strategy at Cirqley, a multi-industry digital marketing agency.
           </p>
           <p className="reveal">
-            Outside legal, I work with SaaS companies and local service businesses on the same problem: working out what people actually
-            search for, then building pages that deserve to rank for it.
+            The niche changes; the problem doesn’t. SaaS, ecommerce, B2B, local services, legal — every brand needs to work out what people
+            actually search for, then publish pages that deserve to rank for it. Regulated topics like law and finance taught me to be
+            accurate first.
           </p>
           <div className="about__approach reveal">
             <h3>How I approach it</h3>
@@ -67,7 +67,7 @@ export function About() {
                 <span>02</span>Map each keyword to a page that can realistically win.
               </li>
               <li>
-                <span>03</span>Write content an attorney would sign off on.
+                <span>03</span>Write content a subject expert would sign off on.
               </li>
               <li>
                 <span>04</span>Get the on-page details right — then measure and refine.

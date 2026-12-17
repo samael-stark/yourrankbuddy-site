@@ -12,15 +12,15 @@ export function Hero() {
         <div className="hero__copy">
           <p className="hero__hello hero__in" style={{ ['--i' as string]: 0 }}>
             <img className="hero__avatar" src="/images/abdul-wahab-160.webp" alt="" width={30} height={30} fetchPriority="low" />
-            Hi, I'm Abdul Wahab — Legal SEO specialist
+            Hi, I'm Abdul Wahab — SEO content writer
           </p>
 
           <h1 id="hero-title" className="hero__title">
             <span className="hero__line hero__in" style={{ ['--i' as string]: 1 }}>
-              I help law firms
+              SEO content
             </span>{' '}
             <span className="hero__line hero__in" style={{ ['--i' as string]: 2 }}>
-              get <span className="hero__mark">found first</span>
+              that <span className="hero__mark">ranks first</span>
             </span>{' '}
             <span className="hero__line hero__in hero__line--soft" style={{ ['--i' as string]: 3 }}>
               on Google and in AI answers.
@@ -28,8 +28,8 @@ export function Hero() {
           </h1>
 
           <p className="hero__lede hero__in" style={{ ['--i' as string]: 4 }}>
-            I plan, write and optimize the pages that bring in qualified clients — for US law firms first, and for SaaS and local service
-            brands too. Research-led, intent-first, and built to rank.
+            I research, write and optimize content that earns first-page positions and AI Overview citations — for SaaS, ecommerce, B2B,
+            local and legal brands. Research-led, intent-first, and built to bring in the right readers.
           </p>
 
           <div className="hero__ctas hero__in" style={{ ['--i' as string]: 5 }}>

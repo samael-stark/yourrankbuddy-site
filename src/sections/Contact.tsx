@@ -3,7 +3,7 @@ import { ArrowUpRight, Mail, Send } from 'lucide-react';
 import { site } from '../data/site';
 
 const endpoint = import.meta.env.VITE_FORM_ENDPOINT as string | undefined;
-const types = ['Law firm', 'SaaS company', 'Local service business', 'Agency / other'];
+const types = ['SaaS / B2B', 'Ecommerce', 'Local business', 'Law firm', 'Agency / other'];
 
 type Status = 'idle' | 'sending' | 'sent' | 'error';
 
@@ -51,7 +51,7 @@ export function Contact() {
               Let’s make your next <span className="contact__win">SEO win</span> happen.
             </h2>
             <p className="reveal">
-              Tell me about your firm or business, the searches you want to show up for and what’s getting in the way. I’ll reply within 24
+              Tell me about your business, the searches you want to show up for and what’s getting in the way. I’ll reply within 24
               hours with honest next steps — even if that means I’m not the right fit.
             </p>
             <ul className="contact__links reveal">
@@ -113,7 +113,7 @@ export function Contact() {
             </fieldset>
             <label>
               <span>What do you need help with?</span>
-              <textarea name="message" rows={4} required placeholder="e.g. Our practice area pages aren’t ranking in Houston…" />
+              <textarea name="message" rows={4} required placeholder="e.g. We publish every week but our blog isn’t ranking…" />
             </label>
             <label className="form__hp" aria-hidden="true">
               Leave this empty

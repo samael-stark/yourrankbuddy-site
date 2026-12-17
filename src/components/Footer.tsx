@@ -13,8 +13,8 @@ export function Footer() {
           <div className="footer__brand">
             <Logo variant="light" />
             <p>
-              The independent SEO practice of Abdul Wahab. Legal SEO, content strategy and on-page SEO for US law firms, SaaS companies and
-              local service businesses. You work with me directly.
+              The independent SEO content practice of Abdul Wahab. SEO writing, content strategy and on-page SEO for SaaS, ecommerce, B2B,
+              local and legal brands. You work with me directly.
             </p>
           </div>
 

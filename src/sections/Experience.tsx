@@ -12,7 +12,7 @@ export function Experience() {
           split
           title={
             <>
-              Seven years inside agencies, law firms and <span className="hl">client accounts.</span>
+              Seven years inside agencies, brands and <span className="hl">client accounts.</span>
             </>
           }
           intro="Full-time strategy work, long-running freelance engagements and a Top Rated Plus Upwork practice — often at the same time."

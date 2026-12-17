@@ -127,36 +127,45 @@ export const processSteps = [
   },
 ];
 
-export const industries = {
-  law: {
-    title: 'Law firms',
-    lede:
-      'Legal SEO is my core specialty. I’ve written for one of the largest family law firms in Texas, a Bay Area bankruptcy practice, a US criminal justice information platform, and an agency serving personal injury firms.',
-    capabilities: [
-      'Practice area pages',
-      'Legal blogs',
-      'Location pages',
-      'Local SEO content',
-      'Keyword research',
-      'Search intent mapping',
-      'On-page optimization',
-      'Legal content strategy',
-    ],
-    areas: ['Divorce', 'Child custody', 'CPS defense', 'Probate', 'Estate planning', 'Bankruptcy', 'Criminal justice'],
-  },
-  saas: {
-    title: 'SaaS companies',
-    lede:
-      'Comparison and problem-aware content for buyers who are still deciding. My Rephrasy article is cited as a named source inside Google’s AI Overview.',
-    capabilities: ['SEO content', 'Keyword research', 'Content optimization', 'Search visibility', 'Content strategy'],
-  },
-  local: {
-    title: 'Local service businesses',
-    lede:
-      'Locally targeted content that brings nearby customers in. My Zisser Marine Service guide ranks first, ahead of national brands and publishers.',
-    capabilities: ['Location-based content', 'Service pages', 'Local keyword targeting', 'On-page optimization', 'Organic visibility'],
-  },
+export type Industry = {
+  key: 'saas' | 'ecommerce' | 'local' | 'legal';
+  title: string;
+  lede: string;
+  proof: string;
+  capabilities: string[];
 };
+
+/** Niches Abdul writes for. Order = display order; each card gets its own visual treatment. */
+export const industries: Industry[] = [
+  {
+    key: 'saas',
+    title: 'SaaS & B2B',
+    lede: 'Comparison, use-case and problem-aware content for buyers who are still deciding.',
+    proof: 'Rephrasy’s AI humanizer guide is cited by name in Google’s AI Overview; Lexington Creative ranks first for aviation SEO intent.',
+    capabilities: ['Comparison pages', 'Use-case content', 'Thought leadership', 'Content strategy'],
+  },
+  {
+    key: 'ecommerce',
+    title: 'Ecommerce',
+    lede: 'Buyer guides and category content that answer the question right before someone buys.',
+    proof: 'Kotriton’s paddle board guide holds the top organic spot beneath the AI Overview.',
+    capabilities: ['Buyer guides', 'Category copy', 'Product-led blogs', 'On-page optimization'],
+  },
+  {
+    key: 'local',
+    title: 'Local & service businesses',
+    lede: 'Locally targeted content and service pages that bring nearby customers in.',
+    proof: 'Zisser Marine Service’s battery guide ranks first, above national brands and publishers.',
+    capabilities: ['Service pages', 'Location pages', 'Local keywords', 'Local blog content'],
+  },
+  {
+    key: 'legal',
+    title: 'Legal & regulated',
+    lede: 'Accurate, plain-spoken content for high-stakes topics, where trust matters more than volume.',
+    proof: 'Family law content for one of the largest family law firms in Texas, plus bankruptcy and criminal justice writing.',
+    capabilities: ['Practice area pages', 'Legal blogs', 'YMYL accuracy', 'Location pages'],
+  },
+];
 
 export const tools = [
   { name: 'Google Search Console', short: 'GSC' },

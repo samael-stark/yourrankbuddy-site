@@ -1,6 +1,6 @@
 # YourRankBuddy
 
-The personal SEO brand and portfolio of **Abdul Wahab**, a Legal SEO specialist and SEO content strategist working with US law firms, SaaS companies and local service businesses.
+The personal SEO brand and portfolio of **Abdul Wahab**, an SEO content writer and strategist who writes content that ranks on Google and gets cited in AI search, for SaaS, ecommerce, B2B, local and legal brands.
 
 > Your SEO Partner. Your Growth Buddy.
 

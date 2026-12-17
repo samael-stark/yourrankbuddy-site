@@ -73,7 +73,7 @@ const og = `
     <div style="width:64px;height:64px">${mark('#F6F1E7', '#252525')}</div><span>your<b>rank</b>buddy</span>
   </div>
   <div style="position:absolute;left:80px;top:215px;font-family:Sora;font-weight:600;font-size:76px;line-height:1.04;letter-spacing:-0.05em;width:1060px">
-    Legal SEO that ranks on Google <span style="color:#D6A943;font-weight:300;font-style:italic">and gets cited by AI.</span>
+    SEO content that ranks on Google <span style="color:#D6A943;font-weight:300;font-style:italic">and gets cited by AI.</span>
   </div>
   <div style="position:absolute;left:80px;bottom:68px;display:flex;gap:14px;font-weight:700;font-size:24px">
     <span style="background:#D6A943;color:#252525;padding:10px 20px;border-radius:999px">Abdul Wahab</span>

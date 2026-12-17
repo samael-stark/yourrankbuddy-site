@@ -15,19 +15,19 @@ const person = {
   '@type': 'Person',
   '@id': `${SITE_URL}/#abdul-wahab`,
   name: site.owner,
-  jobTitle: 'SEO Strategist',
-  description: 'Legal SEO specialist and SEO content strategist working with US law firms, SaaS companies and local service businesses.',
+  jobTitle: 'SEO Content Writer & Strategist',
+  description: 'SEO content writer and strategist creating content that ranks on Google and gets cited in AI search for SaaS, ecommerce, B2B, local and legal brands.',
   url: SITE_URL,
   email: `mailto:${site.email}`,
   sameAs: [site.links.linkedin, site.links.upwork, site.links.portfolio],
   knowsAbout: [
-    'Legal SEO',
-    'Law firm SEO',
-    'SEO content strategy',
     'SEO content writing',
+    'SEO content strategy',
+    'Keyword research',
     'On-page SEO',
     'Local SEO',
     'SaaS SEO',
+    'Legal SEO content',
     'Generative engine optimization',
     'Answer engine optimization',
   ],
@@ -49,7 +49,7 @@ const service = {
   email: site.email,
   founder: { '@id': `${SITE_URL}/#abdul-wahab` },
   areaServed: { '@type': 'Country', name: 'United States' },
-  serviceType: ['Legal SEO', 'SEO content strategy', 'SEO content writing', 'On-page SEO', 'Local SEO', 'SaaS SEO'],
+  serviceType: ['SEO content writing', 'SEO content strategy', 'On-page SEO', 'Keyword research', 'AI search optimization', 'Local SEO', 'SaaS SEO'],
 };
 
 const website = {
@@ -62,9 +62,9 @@ const website = {
 
 export const homeMeta: PageMeta = {
   path: '/',
-  title: 'Legal SEO Specialist & SEO Content Strategist | YourRankBuddy',
+  title: 'SEO Content Writer & Strategist | YourRankBuddy',
   description:
-    'Abdul Wahab helps US law firms, SaaS companies and local service businesses rank on Google and get cited in AI search. Legal SEO, content strategy and on-page SEO.',
+    'Abdul Wahab writes SEO content that ranks on Google and gets cited in AI search. Content strategy, long-form writing and on-page SEO for SaaS, ecommerce, B2B, local and legal brands.',
   jsonLd: [{ '@context': 'https://schema.org', '@graph': [website, person, service] }],
 };
 
@@ -74,7 +74,7 @@ export function caseMeta(slug: string): PageMeta | undefined {
   const path = `/work/${c.slug}`;
   return {
     path,
-    title: `${c.client} — ${c.category === 'Legal' ? 'Legal SEO' : 'SEO'} Case Study | YourRankBuddy`,
+    title: `${c.client} — SEO Content Case Study | YourRankBuddy`,
     description: c.summary,
     jsonLd: [
       {
@@ -135,7 +135,7 @@ export function headTags(meta: PageMeta): string {
     `<meta property="og:image" content="${ogImage}" />`,
     `<meta property="og:image:width" content="1200" />`,
     `<meta property="og:image:height" content="630" />`,
-    `<meta property="og:image:alt" content="YourRankBuddy — Legal SEO and content strategy by Abdul Wahab" />`,
+    `<meta property="og:image:alt" content="YourRankBuddy — SEO content writing and strategy by Abdul Wahab" />`,
     `<meta property="og:locale" content="en_US" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
     `<meta name="twitter:title" content="${esc(meta.title)}" />`,

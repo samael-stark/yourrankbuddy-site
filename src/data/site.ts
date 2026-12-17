@@ -7,11 +7,11 @@ export const SITE_URL = 'https://www.yourrankbuddy.com';
 export const site = {
   brand: 'YourRankBuddy',
   owner: 'Abdul Wahab',
-  role: 'Legal SEO Specialist & SEO Content Strategist',
+  role: 'SEO Content Writer & Strategist',
   tagline: 'Your SEO Partner. Your Growth Buddy.',
   supporting: 'Better Rankings. More Visibility. Real Growth.',
   description:
-    'YourRankBuddy is the SEO practice of Abdul Wahab — a legal SEO specialist and content strategist helping US law firms, SaaS companies and local service businesses rank on Google and get cited in AI search.',
+    'YourRankBuddy is the SEO content practice of Abdul Wahab — an SEO content writer and strategist who researches, writes and optimizes content that ranks on Google and gets cited in AI search, for SaaS, ecommerce, B2B, local and legal brands.',
   email: 'chabdulwahab63@gmail.com',
   links: {
     linkedin: 'https://www.linkedin.com/in/abdul-wahab-chaudhary-87396a419',
