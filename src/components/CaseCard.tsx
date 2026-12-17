@@ -61,7 +61,7 @@ export function FeaturedCase({ c }: { c: CaseStudy }) {
               </li>
             ))}
           </ul>
-          <p className="case-feature__note">Site-wide figures for a firm website with many contributors — context, not a personal claim.</p>
+          <p className="case-feature__note">Site-wide figures for a firm website with many contributors. Context, not a personal claim.</p>
         </div>
       )}
     </article>
@@ -88,7 +88,7 @@ export function QuoteCase({ c }: { c: CaseStudy }) {
           <Quote aria-hidden="true" />
           <p>{c.quote.text}</p>
           <footer>
-            — {c.quote.author}, {c.quote.title}
+            {c.quote.author}, {c.quote.title}
           </footer>
         </blockquote>
       )}

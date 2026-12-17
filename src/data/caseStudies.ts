@@ -38,13 +38,13 @@ export const caseStudies: CaseStudy[] = [
     period: 'Jan 2025 – Present',
     website: 'https://www.bryanfagan.com',
     summary:
-      'Long-form family law content for one of the largest family law firms in Texas — the biggest site I work on.',
+      'Long-form family law content for one of the largest family law firms in Texas, and the biggest site I work on.',
     overview: [
       'The Law Office of Bryan Fagan is one of the largest family law firms in Texas, with a content library covering almost every question a Texas family going through a legal change might search.',
       'I write long-form articles for that library across divorce, child custody, CPS defense, probate and estate planning.',
     ],
     challenge: [
-      'Family law searchers are usually stressed and asking very specific procedural questions. The content has to be accurate, plain-spoken and genuinely useful — anything vague loses the reader and the ranking.',
+      'Family law searchers are usually stressed and asking very specific procedural questions. The content has to be accurate, plain-spoken and genuinely useful. Anything vague loses the reader and the ranking.',
       'The SERPs are crowded with other firms and national legal publishers, and more of those questions now get answered directly inside Google’s AI Overviews. A page has to be good enough to rank and clear enough to be cited.',
     ],
     actions: [
@@ -62,7 +62,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     metricsSource: 'Semrush domain overview for bryanfagan.com · worldwide, desktop · 18 July 2026',
     contributionNote:
-      'These are domain-level figures for the whole firm website, which has many contributors. I’m one of the writers on it. I share them as context for the site I work on — not as results I produced alone.',
+      'These are domain-level figures for the whole firm website, which has many contributors. I’m one of the writers on it. I share them as context for the site I work on, not as results I produced alone.',
     practiceAreas: ['Divorce', 'Child custody', 'CPS defense', 'Probate', 'Estate planning'],
     images: [
       {
@@ -89,7 +89,7 @@ export const caseStudies: CaseStudy[] = [
     role: 'SEO blog writer (Upwork contract)',
     period: 'Completed contract',
     summary:
-      'Blog content for a bankruptcy practice that had tried several writers — and picked mine as the one that stood out.',
+      'Blog content for a bankruptcy practice that had tried several writers, and picked mine as the one that stood out.',
     overview: [
       'Bay Area Bankruptcy Lawyers hired me through Upwork to write blog content for their bankruptcy website.',
       'The firm had worked with multiple blog writers before. The brief was simple: content that sounds like it belongs on a law firm website and answers what people researching bankruptcy actually want to know.',

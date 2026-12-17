@@ -14,7 +14,7 @@ export function Services() {
           split
           title={
             <>
-              Ten ways I help you <span className="hl">rank</span> — one I’m known for.
+              Ten ways I help you <span className="hl">rank</span>, and one I’m known for.
             </>
           }
           intro="Every service connects back to the same thing: pages that match search intent, rank for the right queries and bring in the right people."

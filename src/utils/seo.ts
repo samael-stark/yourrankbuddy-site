@@ -74,7 +74,7 @@ export function caseMeta(slug: string): PageMeta | undefined {
   const path = `/work/${c.slug}`;
   return {
     path,
-    title: `${c.client} — SEO Content Case Study | YourRankBuddy`,
+    title: `${c.client}: SEO Content Case Study | YourRankBuddy`,
     description: c.summary,
     jsonLd: [
       {
@@ -135,7 +135,7 @@ export function headTags(meta: PageMeta): string {
     `<meta property="og:image" content="${ogImage}" />`,
     `<meta property="og:image:width" content="1200" />`,
     `<meta property="og:image:height" content="630" />`,
-    `<meta property="og:image:alt" content="YourRankBuddy — SEO content writing and strategy by Abdul Wahab" />`,
+    `<meta property="og:image:alt" content="YourRankBuddy: SEO content writing and strategy by Abdul Wahab" />`,
     `<meta property="og:locale" content="en_US" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
     `<meta name="twitter:title" content="${esc(meta.title)}" />`,

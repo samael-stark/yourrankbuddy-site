@@ -9,7 +9,7 @@ export function About() {
         <div className="about__side">
           <span className="eyebrow reveal">About</span>
           <h2 id="about-title" className="about__title reveal" style={{ ['--delay' as string]: '80ms' }}>
-            SEO isn’t a word count. It’s knowing what the searcher needs — and building the page that answers it best.
+            SEO isn’t a word count. It’s knowing what the searcher needs, and building the page that answers it best.
           </h2>
 
           <aside className="about__card reveal" style={{ ['--delay' as string]: '160ms' }} aria-label="Quick facts">
@@ -44,16 +44,16 @@ export function About() {
 
         <div className="about__body">
           <p className="about__lead reveal">
-            I’m Abdul Wahab, and YourRankBuddy is how I work with clients directly — no account managers, no handoffs, no junior writer
-            you never meet.
+            I’m Abdul Wahab, your rank buddy. You work with me directly: no account managers, no handoffs, no junior writer you never
+            meet.
           </p>
           <p className="reveal">
-            For seven years I’ve planned, written and optimized SEO content in agency and freelance roles — 142 projects on Upwork alone.
+            For seven years I’ve planned, written and optimized SEO content in agency and freelance roles, with 142 projects on Upwork alone.
             I’ve written the pages that rank first for a marine service company, an ecommerce brand and a B2B agency, and a guide that Google’s
             AI Overview cites by name for a SaaS tool. Today I lead content strategy at Cirqley, a multi-industry digital marketing agency.
           </p>
           <p className="reveal">
-            The niche changes; the problem doesn’t. SaaS, ecommerce, B2B, local services, legal — every brand needs to work out what people
+            The niche changes; the problem doesn’t. SaaS, ecommerce, B2B, local services, legal: every brand needs to work out what people
             actually search for, then publish pages that deserve to rank for it. Regulated topics like law and finance taught me to be
             accurate first.
           </p>
@@ -70,7 +70,7 @@ export function About() {
                 <span>03</span>Write content a subject expert would sign off on.
               </li>
               <li>
-                <span>04</span>Get the on-page details right — then measure and refine.
+                <span>04</span>Get the on-page details right, then measure and refine.
               </li>
             </ol>
           </div>

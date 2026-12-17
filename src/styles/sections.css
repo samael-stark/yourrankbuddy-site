@@ -617,7 +617,7 @@
 }
 
 /* ==========================================================================
-   Services — bento grid
+   Services: bento grid
    ========================================================================== */
 .services__grid {
   display: grid;
@@ -773,7 +773,7 @@
 }
 
 /* ==========================================================================
-   Industries — four equal niches, four distinct treatments
+   Industries: four equal niches, four distinct treatments
    ========================================================================== */
 .ind {
   display: grid;

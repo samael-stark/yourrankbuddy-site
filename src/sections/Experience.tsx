@@ -15,7 +15,7 @@ export function Experience() {
               Seven years inside agencies, brands and <span className="hl">client accounts.</span>
             </>
           }
-          intro="Full-time strategy work, long-running freelance engagements and a Top Rated Plus Upwork practice — often at the same time."
+          intro="Full-time strategy work, long-running freelance engagements and a Top Rated Plus Upwork practice, often at the same time."
         />
 
         <ol className="timeline">

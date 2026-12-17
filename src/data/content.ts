@@ -92,7 +92,7 @@ export const alsoWorkedWith = [
   'Rarescents',
 ];
 
-export const certifications = ['LLM SEO — Udemy', 'On-Page SEO — Udemy'];
+export const certifications = ['LLM SEO (Udemy)', 'On-Page SEO (Udemy)'];
 
 export const processSteps = [
   {
@@ -107,7 +107,7 @@ export const processSteps = [
   },
   {
     title: 'Strategy & Planning',
-    body: 'Keywords mapped to pages, pages mapped to intent, all ordered by impact — so nothing gets written without a reason.',
+    body: 'Keywords mapped to pages, pages mapped to intent, all ordered by impact, so nothing gets written without a reason.',
     output: 'Keyword map, roadmap, briefs',
   },
   {
@@ -179,7 +179,7 @@ export const tools = [
 
 /**
  * Genuine Upwork reviews (verbatim excerpts). To use the full review text,
- * paste it from your Upwork profile — never edit the client's words.
+ * paste it from your Upwork profile. Never edit the client's words.
  */
 export const testimonials = [
   {
@@ -195,7 +195,7 @@ export const testimonials = [
   },
   {
     quote: 'What stood out most was Abdul’s communication.',
-    context: 'Plain-language explanations, fast responses — and plans to hire again for SEO projects.',
+    context: 'Plain-language explanations, fast responses, and plans to hire again for SEO projects.',
     author: 'Robert',
     title: 'CEO, marketing agency · United Kingdom',
   },

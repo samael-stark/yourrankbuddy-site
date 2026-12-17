@@ -18,8 +18,8 @@ export function Contact() {
 
     // No form service configured: open the visitor's email app with everything filled in.
     if (!endpoint) {
-      const subject = `SEO project enquiry — ${data.type || 'New project'}`;
-      const body = [`Name: ${data.name}`, `Email: ${data.email}`, `Website: ${data.website || '—'}`, `Business type: ${data.type}`, '', data.message].join('\n');
+      const subject = `SEO project enquiry: ${data.type || 'New project'}`;
+      const body = [`Name: ${data.name}`, `Email: ${data.email}`, `Website: ${data.website || 'Not provided'}`, `Business type: ${data.type}`, '', data.message].join('\n');
       window.location.href = `mailto:${site.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
       setStatus('sent');
       return;
@@ -52,7 +52,7 @@ export function Contact() {
             </h2>
             <p className="reveal">
               Tell me about your business, the searches you want to show up for and what’s getting in the way. I’ll reply within 24
-              hours with honest next steps — even if that means I’m not the right fit.
+              hours with honest next steps, even if that means I’m not the right fit.
             </p>
             <ul className="contact__links reveal">
               <li>
@@ -124,7 +124,7 @@ export function Contact() {
               <Send aria-hidden="true" />
             </button>
             <p id="form-note" className="form__note" role="status" aria-live="polite">
-              {status === 'sent' && (endpoint ? 'Thanks — your message is on its way. I’ll reply within 24 hours.' : 'Your email app should open with your message ready to send.')}
+              {status === 'sent' && (endpoint ? 'Thanks! Your message is on its way. I’ll reply within 24 hours.' : 'Your email app should open with your message ready to send.')}
               {status === 'error' && (
                 <>
                   Something went wrong. Please email me directly at <a href={`mailto:${site.email}`}>{site.email}</a>.

@@ -118,7 +118,7 @@ export default function CaseStudyPage() {
               <blockquote className="cs__quote">
                 <Quote aria-hidden="true" />
                 <p>“{c.quote.text}”</p>
-                <footer>— {c.quote.author}, {c.quote.title} · Upwork review</footer>
+                <footer>{c.quote.author}, {c.quote.title} · Upwork review</footer>
               </blockquote>
             )}
             <p className="cs__note">

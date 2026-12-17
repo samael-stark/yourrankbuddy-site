@@ -55,7 +55,7 @@ export function Nav() {
   return (
     <header className={`nav ${scrolled || !isHome ? 'nav--scrolled' : ''} ${open ? 'nav--open' : ''}`}>
       <div className="nav__inner container">
-        <Link to="/#home" className="nav__brand" aria-label="YourRankBuddy — home">
+        <Link to="/#home" className="nav__brand" aria-label="YourRankBuddy home">
           <Logo variant={open ? 'light' : 'dark'} />
         </Link>
 

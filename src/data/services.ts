@@ -28,7 +28,7 @@ export const services: Service[] = [
     icon: PenLine,
     featured: true,
     body:
-      'Long-form articles, pillar pages, buyer guides and blog programs — researched properly, written for real readers, and built to earn first-page positions and AI Overview citations.',
+      'Long-form articles, pillar pages, buyer guides and blog programs: researched properly, written for real readers, and built to earn first-page positions and AI Overview citations.',
     points: [
       'Blog posts, guides and pillar pages',
       'Written to search intent, not word count',
@@ -49,7 +49,7 @@ export const services: Service[] = [
   {
     title: 'On-Page SEO',
     icon: ListChecks,
-    body: 'Titles, metas, heading structure, internal links, alt text and schema — the details that decide close calls.',
+    body: 'Titles, metas, heading structure, internal links, alt text and schema: the details that decide close calls.',
   },
   {
     title: 'GEO / AEO / AI Search',
@@ -82,6 +82,6 @@ export const services: Service[] = [
     title: 'WordPress Publishing',
     wide: true,
     icon: LayoutTemplate,
-    body: 'Formatted, linked and optimized in WordPress — ready to go live, not a Google Doc you still have to fix.',
+    body: 'Formatted, linked and optimized in WordPress, ready to go live, not a Google Doc you still have to fix.',
   },
 ];

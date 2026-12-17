@@ -1,7 +1,7 @@
 import { Search, Sparkles } from 'lucide-react';
 
 /**
- * Illustrative search results page — the outcome YourRankBuddy works toward:
+ * Illustrative search results page: the outcome YourRankBuddy works toward:
  * a page that is cited in the AI answer and holds the top organic result.
  * It is an illustration (placeholder domain), not a claim about a specific client.
  */

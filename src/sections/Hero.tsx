@@ -12,7 +12,7 @@ export function Hero() {
         <div className="hero__copy">
           <p className="hero__hello hero__in" style={{ ['--i' as string]: 0 }}>
             <img className="hero__avatar" src="/images/abdul-wahab-160.webp" alt="" width={30} height={30} fetchPriority="low" />
-            Hi, I'm Abdul Wahab — SEO content writer
+            Hi, I'm Abdul Wahab, SEO content writer
           </p>
 
           <h1 id="hero-title" className="hero__title">
@@ -28,7 +28,7 @@ export function Hero() {
           </h1>
 
           <p className="hero__lede hero__in" style={{ ['--i' as string]: 4 }}>
-            I research, write and optimize content that earns first-page positions and AI Overview citations — for SaaS, ecommerce, B2B,
+            I research, write and optimize content that earns first-page positions and AI Overview citations for SaaS, ecommerce, B2B,
             local and legal brands. Research-led, intent-first, and built to bring in the right readers.
           </p>
 
