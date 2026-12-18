@@ -60,7 +60,7 @@ export function Contact() {
                   <Mail aria-hidden="true" />
                   <span>
                     <small>Email</small>
-                    {site.email}
+                    {site.email.split('@')[0]}@<wbr />{site.email.split('@')[1]}
                   </span>
                 </a>
               </li>
