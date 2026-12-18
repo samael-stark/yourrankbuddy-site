@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 
-/** Returns the id of the section currently crossing the upper third of the viewport. */
+// id of the section in the top third of the screen
 export function useActiveSection(ids: readonly string[], enabled = true) {
   const [active, setActive] = useState(ids[0]);
   useEffect(() => {

@@ -1,7 +1,4 @@
-/**
- * Core brand + contact details. Edit here and every section updates.
- * SITE_URL is a placeholder until the custom domain is connected (see README).
- */
+// Brand and contact details, used across the site.
 export const SITE_URL = 'https://www.yourrankbuddy.com';
 
 export const site = {
@@ -20,7 +17,7 @@ export const site = {
   },
 } as const;
 
-/** Verified figures (Upwork profile + resume, Dec 2026). Update when they change. */
+// From the Upwork profile and resume (Dec 2026).
 export const stats = [
   { value: 7, suffix: '', label: 'Years in SEO & content', note: 'Agency + freelance' },
   { value: 142, suffix: '', label: 'Projects completed', note: 'On Upwork' },

@@ -1,4 +1,4 @@
-/* ---------- Buttons ---------- */
+/* buttons */
 .btn {
   --btn-bg: var(--charcoal);
   --btn-fg: var(--ivory);
@@ -83,7 +83,7 @@
   padding: 0 1.1rem;
 }
 
-/* ---------- Text link with animated underline ---------- */
+/* text link with animated underline */
 .link {
   position: relative;
   display: inline-flex;
@@ -109,7 +109,7 @@
   transform: translate(2px, -2px);
 }
 
-/* ---------- Section heading ---------- */
+/* section heading */
 .eyebrow {
   display: inline-flex;
   align-items: center;
@@ -162,7 +162,7 @@
   }
 }
 
-/* ---------- Chips / tags ---------- */
+/* chips / tags */
 .chip {
   display: inline-flex;
   align-items: center;
@@ -205,7 +205,7 @@
   100% { box-shadow: 0 0 0 0 rgba(214, 169, 67, 0); }
 }
 
-/* ---------- Logo ---------- */
+/* logo */
 .logo {
   display: inline-flex;
   align-items: center;

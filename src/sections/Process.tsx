@@ -5,7 +5,7 @@ import { processSteps } from '../data/content';
 export function Process() {
   const listRef = useRef<HTMLOListElement>(null);
 
-  // Fill the timeline line as the reader scrolls through the steps.
+  // fill the line on scroll
   useEffect(() => {
     const el = listRef.current;
     if (!el) return;

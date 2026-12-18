@@ -120,7 +120,7 @@ export const allRoutes = ['/', ...caseStudies.map((c) => `/work/${c.slug}`)];
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 
-/** Head tags, used by the prerender script. */
+// used by scripts/prerender.mjs
 export function headTags(meta: PageMeta): string {
   const url = `${SITE_URL}${meta.path === '/' ? '/' : meta.path}`;
   return [

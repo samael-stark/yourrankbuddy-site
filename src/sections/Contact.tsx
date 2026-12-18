@@ -2,11 +2,11 @@ import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Check, Mail, Send } from 'lucide-react';
 import { site } from '../data/site';
 
-/** Step 1. "Something else" reveals a short text field. */
+// step 1
 const industries = ['SaaS / B2B', 'Ecommerce', 'Local business', 'Legal', 'Healthcare', 'Real estate', 'Something else'];
 const OTHER = 'Something else';
 
-/** Step 2 (pick any). */
+// step 2
 const contentTypes = [
   'Blog posts & guides',
   'Service or landing pages',
@@ -15,7 +15,7 @@ const contentTypes = [
   'Not sure yet',
 ];
 
-/** Step 3 (pick one). */
+// step 3
 const timelines = ['As soon as possible', 'Within a month', 'In the next few months', 'Just exploring'];
 
 const TOTAL = 4;
@@ -33,7 +33,7 @@ export function Contact() {
   const stepRef = useRef<HTMLDivElement>(null);
   const first = useRef(true);
 
-  // Move focus to the new step so keyboard and screen-reader users follow along.
+  // focus the new step for keyboard users
   useEffect(() => {
     if (first.current) {
       first.current = false;
@@ -71,7 +71,7 @@ export function Contact() {
     }
     const form = e.currentTarget;
     const data = Object.fromEntries(new FormData(form)) as Record<string, string>;
-    if (data.company_url_confirm) return; // honeypot: bots fill hidden fields
+    if (data.company_url_confirm) return; // honeypot
 
     try {
       setStatus('sending');

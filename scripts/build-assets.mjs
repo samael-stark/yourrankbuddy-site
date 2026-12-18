@@ -1,8 +1,5 @@
-/**
- * Regenerates favicon PNGs, favicon.ico, logo wordmarks and the Open Graph image
- * by screenshotting small HTML templates with headless Chrome/Edge.
- * Run manually after changing the logo: `npm run assets`. Set CHROME_PATH if needed.
- */
+// npm run assets: renders favicons, wordmarks and og-image with headless Chrome.
+// Set CHROME_PATH if Chrome/Edge isn't found.
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
@@ -50,7 +47,7 @@ for (const [size, out] of [[32, 'favicon/icon-32.png'], [180, 'favicon/apple-tou
   shot(`icon-${size}`, size, size, `<div style="width:${size}px;height:${size}px;padding:${pad}px">${mark('#252525', '#F6F1E7')}</div>`, resolve(pub, out));
 }
 
-// favicon.ico (PNG payload inside an ICO container)
+// favicon.ico
 const png = readFileSync(resolve(pub, 'favicon/icon-32.png'));
 const header = Buffer.alloc(22);
 header.writeUInt16LE(0, 0); header.writeUInt16LE(1, 2); header.writeUInt16LE(1, 4);
@@ -59,7 +56,7 @@ header.writeUInt16LE(1, 10); header.writeUInt16LE(32, 12); header.writeUInt32LE(
 writeFileSync(resolve(pub, 'favicon.ico'), Buffer.concat([header, png]));
 console.log('  wrote ./public/favicon.ico');
 
-// Wordmarks (for social profiles, proposals, etc.)
+// Wordmarks
 const word = (tile, ink, text, bg) => `<div style="display:flex;align-items:center;gap:22px;height:160px;padding:0 40px;background:${bg};font-family:Sora;font-size:72px;letter-spacing:-0.045em;color:${text}"><div style="width:100px;height:100px">${mark(tile, ink)}</div><span style="font-weight:400">your<b style="font-weight:700">rank</b>buddy</span></div>`;
 shot('wordmark-dark', 760, 160, word('#252525', '#F6F1E7', '#252525', '#F6F1E7'), resolve(pub, 'icons/wordmark-on-ivory.png'));
 shot('wordmark-light', 760, 160, word('#F6F1E7', '#252525', '#F6F1E7', '#252525'), resolve(pub, 'icons/wordmark-on-charcoal.png'));

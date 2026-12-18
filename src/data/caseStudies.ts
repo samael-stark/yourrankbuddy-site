@@ -1,10 +1,4 @@
-/**
- * Case studies. Every claim here is sourced from Abdul's resume, Upwork reviews
- * or the public portfolio. Do not add numbers that cannot be verified.
- *
- * To add a screenshot: put the file in /public/images/work/ and add it to `images`
- * with an alt text and a caption.
- */
+// Screenshots go in public/images/work/.
 
 export type Metric = { value: string; label: string; detail?: string };
 
@@ -114,10 +108,7 @@ export const caseStudies: CaseStudy[] = [
   },
 ];
 
-/**
- * Single pages Abdul planned and wrote that hold a top result or AI Overview citation.
- * `query` is only set where the screenshot shows the exact search typed.
- */
+// query: only where the screenshot shows the search
 export type SerpWin = {
   title: string;
   query?: string;

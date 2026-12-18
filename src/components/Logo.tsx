@@ -1,9 +1,6 @@
 type MarkProps = { variant?: 'dark' | 'light'; className?: string; title?: string };
 
-/**
- * The YourRankBuddy mark: a Y whose right arm becomes a mustard arrow climbing up and to the right.
- * dark = charcoal tile (for ivory backgrounds) · light = ivory tile (for charcoal backgrounds)
- */
+// dark tile for light backgrounds, light tile for dark ones
 export function LogoMark({ variant = 'dark', className = 'logo__mark', title }: MarkProps) {
   const tile = variant === 'dark' ? '#252525' : '#F6F1E7';
   const ink = variant === 'dark' ? '#F6F1E7' : '#252525';

@@ -1,7 +1,4 @@
-/**
- * Prerenders every route to static HTML (good for SEO and LCP), then writes
- * sitemap.xml, robots.txt and 404.html. Runs after `vite build` + the SSR build.
- */
+// Renders each route to static HTML, plus sitemap.xml, robots.txt and 404.html.
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';

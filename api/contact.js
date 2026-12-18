@@ -1,18 +1,9 @@
-/**
- * POST /api/contact
- * Receives the quick question card and emails it to Abdul through Resend (free tier).
- * Runs on Vercel's servers, so RESEND_API_KEY never reaches the browser.
- *
- * Environment variables (set in Vercel → Project → Settings → Environment Variables):
- *   RESEND_API_KEY     required. From resend.com → API Keys.
- *   CONTACT_TO_EMAIL   required. The inbox that receives enquiries (the email you signed up to Resend with,
- *                      unless you have verified your own domain in Resend).
- *   CONTACT_FROM_EMAIL optional. Defaults to Resend's shared sender, onboarding@resend.dev.
- */
+// POST /api/contact: emails the quick question card answers via Resend.
+// Env: RESEND_API_KEY, CONTACT_TO_EMAIL, CONTACT_FROM_EMAIL (optional).
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
-/** Trim, cap the length and, for single-line fields, remove line breaks. */
+// trim, cap length, strip newlines from single-line fields
 function clean(value, max, singleLine = true) {
   if (typeof value !== 'string') return '';
   let v = value.trim().slice(0, max);

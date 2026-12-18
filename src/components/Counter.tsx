@@ -2,10 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 
 type Props = { value: number; decimals?: number; suffix?: string; duration?: number };
 
-/**
- * Counts up to a verified figure when it scrolls into view.
- * Renders the final value on the server (and for reduced-motion users) so the number is never wrong or missing.
- */
+// Counts up on scroll. SSR and reduced motion get the final number.
 export function Counter({ value, decimals = 0, suffix = '', duration = 1400 }: Props) {
   const ref = useRef<HTMLSpanElement>(null);
   const [display, setDisplay] = useState(value);
@@ -15,7 +12,7 @@ export function Counter({ value, decimals = 0, suffix = '', duration = 1400 }: P
     if (!el) return;
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const rect = el.getBoundingClientRect();
-    if (rect.top < window.innerHeight && rect.bottom > 0) return; // already on screen: keep final value
+    if (rect.top < window.innerHeight && rect.bottom > 0) return; // already visible
     setDisplay(0);
     let raf = 0;
     const io = new IntersectionObserver(

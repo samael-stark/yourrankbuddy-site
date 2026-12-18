@@ -1,6 +1,4 @@
-/* ==========================================================================
-   Hero
-   ========================================================================== */
+/* Hero */
 .hero {
   position: relative;
   padding-top: calc(var(--nav-h) + clamp(2rem, 1rem + 4vw, 5rem));
@@ -151,7 +149,7 @@
   color: var(--muted-strong);
 }
 
-/* Hero entrance */
+/* hero animation */
 .js .hero__in {
   opacity: 0;
   transform: translateY(22px);
@@ -165,7 +163,7 @@
   }
 }
 
-/* ---------- SERP illustration ---------- */
+/* SERP mock */
 .serp {
   position: relative;
   margin: 0 auto;
@@ -401,9 +399,7 @@
   }
 }
 
-/* ==========================================================================
-   Stats band
-   ========================================================================== */
+/* Stats band */
 .stats {
   padding-block: clamp(3rem, 2rem + 3vw, 4.5rem);
   background: var(--charcoal);
@@ -473,9 +469,7 @@
   order: 3;
 }
 
-/* ==========================================================================
-   About
-   ========================================================================== */
+/* About */
 .about__grid {
   display: grid;
   gap: clamp(2.5rem, 1rem + 5vw, 5rem);
@@ -610,9 +604,7 @@
   color: var(--charcoal);
 }
 
-/* ==========================================================================
-   Services: bento grid
-   ========================================================================== */
+/* Services */
 .services__grid {
   display: grid;
   gap: 1rem;
@@ -766,9 +758,7 @@
   margin-top: 0.15rem;
 }
 
-/* ==========================================================================
-   Industries: four equal niches, four distinct treatments
-   ========================================================================== */
+/* Industries */
 .ind {
   display: grid;
   gap: 1rem;
@@ -856,7 +846,7 @@
   background: var(--mustard);
 }
 
-/* SaaS & B2B: charcoal */
+/* saas */
 .ind__card--saas {
   background: var(--charcoal);
   color: var(--ivory);
@@ -872,12 +862,12 @@
 .ind__card--saas .ind__proof {
   color: var(--muted-on-dark);
 }
-/* Ecommerce: white */
+/* ecommerce */
 .ind__card--ecommerce {
   background: var(--white);
   border: 1px solid var(--stone);
 }
-/* Local: mustard */
+/* local */
 .ind__card--local {
   background: var(--mustard);
   color: var(--charcoal);
@@ -888,7 +878,7 @@
 .ind__card--local .ind__tags li::before {
   background: var(--charcoal);
 }
-/* Legal: stone paper */
+/* legal */
 .ind__card--legal {
   background: var(--ivory-deep);
   border: 1px solid var(--stone);
@@ -900,9 +890,7 @@
   color: var(--muted-strong);
 }
 
-/* ==========================================================================
-   Work
-   ========================================================================== */
+/* Work */
 .work {
   overflow: hidden;
 }
@@ -969,7 +957,7 @@
 .case-quote h3 {
   font-size: var(--fs-2xl);
 }
-/* Whole card is clickable via the title link's pseudo-element */
+/* whole card clickable */
 .case-feature__link::after {
   content: '';
   position: absolute;
@@ -1127,7 +1115,7 @@
   font-weight: 700;
 }
 
-/* Page-level wins */
+/* page wins */
 .engagements {
   margin-top: clamp(3.5rem, 2rem + 4vw, 5.5rem);
 }
@@ -1281,9 +1269,7 @@
   line-height: 1.55;
 }
 
-/* ==========================================================================
-   Process timeline
-   ========================================================================== */
+/* Process timeline */
 .process__grid {
   display: grid;
   gap: 1rem;
@@ -1389,9 +1375,7 @@
   background: var(--mustard);
 }
 
-/* ==========================================================================
-   Experience
-   ========================================================================== */
+/* Experience */
 .timeline {
   border-top: 1px solid var(--charcoal-line);
 }
@@ -1521,9 +1505,7 @@
   color: var(--mustard);
 }
 
-/* ==========================================================================
-   Tools strip
-   ========================================================================== */
+/* Tools strip */
 .tools {
   padding-block: clamp(2.5rem, 2rem + 2vw, 3.75rem);
   border-bottom: 1px solid var(--stone);
@@ -1587,9 +1569,7 @@
   font-weight: 700;
 }
 
-/* ==========================================================================
-   Testimonials
-   ========================================================================== */
+/* Testimonials */
 .tst {
   display: grid;
   gap: 1rem;
@@ -1687,9 +1667,7 @@
   font-weight: 700;
 }
 
-/* ==========================================================================
-   Contact
-   ========================================================================== */
+/* Contact */
 .contact {
   padding-top: 0;
 }
@@ -1922,7 +1900,7 @@
   text-decoration: underline;
 }
 
-/* Quick question card (two steps, then a thank-you) */
+/* quick question card */
 .qcard {
   gap: 1rem;
 }
@@ -2054,9 +2032,7 @@
   height: 26px;
 }
 
-/* ==========================================================================
-   404
-   ========================================================================== */
+/* 404 */
 .notfound {
   min-height: 80vh;
   display: grid;
@@ -2082,7 +2058,7 @@
   color: var(--muted-strong);
 }
 
-/* ---------- Small-screen refinements ---------- */
+/* small screens */
 .hero__inner > *,
 .about__grid > *,
 .process__grid > *,

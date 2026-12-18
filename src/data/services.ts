@@ -18,7 +18,7 @@ export type Service = {
   icon: LucideIcon;
   points?: string[];
   featured?: boolean;
-  /** Spans two columns on wide screens (keeps the bento grid even). */
+  // two columns wide
   wide?: boolean;
 };
 

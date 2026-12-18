@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 
-/** Observes every `.reveal` element under the document and adds `.is-visible` once it enters the viewport. */
+// adds .is-visible to .reveal elements as they scroll in
 export function useReveal(key: unknown) {
   useEffect(() => {
     const els = Array.from(document.querySelectorAll<HTMLElement>('.reveal:not(.is-visible)'));

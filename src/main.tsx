@@ -15,6 +15,6 @@ const app = (
   </StrictMode>
 );
 
-// Production pages are prerendered to static HTML and hydrated; dev renders from scratch.
+// prerendered in production, client-rendered in dev
 if (root.hasChildNodes()) hydrateRoot(root, app);
 else createRoot(root).render(app);

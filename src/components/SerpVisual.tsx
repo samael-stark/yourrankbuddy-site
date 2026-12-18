@@ -1,10 +1,6 @@
 import { Search, Sparkles } from 'lucide-react';
 
-/**
- * Illustrative search results page: the outcome YourRankBuddy works toward:
- * a page that is cited in the AI answer and holds the top organic result.
- * It is an illustration (placeholder domain), not a claim about a specific client.
- */
+// Mock results page for the hero. Placeholder domain, not a real client.
 export function SerpVisual() {
   return (
     <figure className="serp" aria-label="Illustration: a brand's article cited in Google's AI Overview and ranking first">

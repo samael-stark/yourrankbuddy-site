@@ -1,4 +1,3 @@
-/** Experience, process, industries, tools and testimonials. All sourced from the resume and Upwork. */
 
 export type Role = {
   company: string;
@@ -135,7 +134,7 @@ export type Industry = {
   capabilities: string[];
 };
 
-/** Niches Abdul writes for. Order = display order; each card gets its own visual treatment. */
+// display order
 export const industries: Industry[] = [
   {
     key: 'saas',
@@ -177,10 +176,7 @@ export const tools = [
   { name: 'Claude', short: 'Cl' },
 ];
 
-/**
- * Genuine Upwork reviews (verbatim excerpts). To use the full review text,
- * paste it from your Upwork profile. Never edit the client's words.
- */
+// Upwork reviews, quoted as written
 export const testimonials = [
   {
     quote: 'Abdul did a great job writing blog content for our bankruptcy website. … Highly recommended.',

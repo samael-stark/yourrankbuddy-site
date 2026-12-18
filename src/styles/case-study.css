@@ -1,6 +1,4 @@
-/* ==========================================================================
-   Case study detail page
-   ========================================================================== */
+/* Case study detail page */
 .cs__hero {
   position: relative;
   padding-top: calc(var(--nav-h) + clamp(2.5rem, 1.5rem + 4vw, 5rem));

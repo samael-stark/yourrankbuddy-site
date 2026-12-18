@@ -9,10 +9,8 @@ import { useReveal } from './hooks/useReveal';
 import { metaFor } from './utils/seo';
 import { scrollBehavior } from './utils/motion';
 
-/** Scrolls to the hash target (or top) on navigation and keeps <title>/description in sync. */
 function RouteEffects() {
-  // `key` changes on every navigation, even a click on a link to the URL we're already on
-  // (e.g. pressing "Explore My Work" again after scrolling back up), so the scroll still runs.
+  // key changes even when the same #link is clicked twice
   const { pathname, hash, key } = useLocation();
   useReveal(pathname);
 
