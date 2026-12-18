@@ -36,6 +36,8 @@ public/
   images/             put screenshots and photos here
   og-image.png        social share image (1200×630)
   site.webmanifest
+api/
+  contact.js          serverless function: emails the contact card via Resend
 scripts/
   prerender.mjs       renders each route to HTML, writes sitemap.xml, robots.txt, 404.html
   build-assets.mjs    regenerates favicons, wordmarks and the OG image
@@ -113,17 +115,21 @@ The mark is in `src/components/Logo.tsx` and `public/favicon/favicon.svg`. If yo
 
 ---
 
-## Contact form
+## Contact card
 
-The form works with **no service and no API keys**. On submit it opens the visitor's email app with the subject and message already filled in, addressed to `site.email`.
+The contact section is a two-step "Quick question" card: the visitor picks an industry, then leaves their name, email and an optional note. It POSTs to `/api/contact` (`api/contact.js`), a Vercel serverless function that emails you through [Resend](https://resend.com). The free tier covers 3,000 emails a month. The API key lives only on Vercel's servers, never in the browser bundle.
 
-To receive submissions directly instead (optional, free tiers exist):
+Set it up once:
 
-1. Create a form on [Formspree](https://formspree.io) (or any service that accepts a JSON POST).
-2. In Vercel, go to **Project → Settings → Environment Variables** and add `VITE_FORM_ENDPOINT` = your form URL (e.g. `https://formspree.io/f/abcdwxyz`).
-3. Redeploy. The form will now POST to that endpoint and show a success message.
+1. Create a free account at [resend.com](https://resend.com) and go to **API Keys → Create API key**.
+2. In Vercel, go to **Project → Settings → Environment Variables** and add:
+   - `RESEND_API_KEY`: the key from step 1
+   - `CONTACT_TO_EMAIL`: the inbox for enquiries. Until you verify your own domain in Resend, this must be the email you signed up to Resend with.
+3. Redeploy. Each enquiry arrives with **Reply-To** set to the visitor, so you can just hit Reply.
 
-For local testing, copy `.env.example` to `.env` and fill in the same variable. `.env` is git-ignored.
+Optional: after verifying yourrankbuddy.com in Resend, set `CONTACT_FROM_EMAIL` (for example `YourRankBuddy <hello@yourrankbuddy.com>`) and you can send to any inbox.
+
+If the email can't be sent, the card tells the visitor and shows your email address instead. `npm run preview` has no `/api`, so locally the card always shows that message. Use `vercel dev` to test it end to end.
 
 ---
 
@@ -162,7 +168,7 @@ Vercel reads `vercel.json`, so the defaults are already correct:
 | Install command | `npm install` |
 | Node.js version | 20.x or newer |
 
-Add `VITE_FORM_ENDPOINT` under Environment Variables only if you're using a form service.
+Add `RESEND_API_KEY` and `CONTACT_TO_EMAIL` under Environment Variables (see **Contact card** above).
 
 ### 4. Deploy
 

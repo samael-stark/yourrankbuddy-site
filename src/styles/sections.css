@@ -1922,6 +1922,110 @@
   text-decoration: underline;
 }
 
+/* Quick question card (two steps, then a thank-you) */
+.qcard {
+  gap: 1rem;
+}
+.qcard__top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.qcard__top h3 {
+  font-size: var(--fs-xl);
+}
+.qcard__count {
+  flex: none;
+  white-space: nowrap;
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--muted-strong);
+}
+.qcard__bar {
+  height: 4px;
+  border-radius: 4px;
+  background: var(--stone-soft);
+  overflow: hidden;
+}
+.qcard__bar span {
+  display: block;
+  height: 100%;
+  background: var(--mustard);
+  transition: width var(--dur) var(--ease-out);
+}
+.qcard__step {
+  display: grid;
+  gap: 1.1rem;
+  padding-top: 0.4rem;
+}
+.qcard__step .form__types legend {
+  font-size: var(--fs-lg);
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+  margin-bottom: 0.8rem;
+}
+.qcard__picked {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.6rem;
+  padding: 0.6rem 0.9rem;
+  border-radius: 12px;
+  background: var(--mustard-wash);
+  font-size: var(--fs-sm);
+}
+.qcard__ask {
+  font-family: var(--font-display);
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.qcard__change {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  color: var(--mustard-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.qcard__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+.qcard__actions .form__submit {
+  margin-top: 0;
+}
+.qcard__done {
+  justify-items: start;
+  padding-block: 1.2rem 0.6rem;
+}
+.qcard__done p {
+  font-size: var(--fs-lg);
+  max-width: 40ch;
+}
+.qcard__done p:focus {
+  outline: none;
+}
+.qcard__tick {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--mustard);
+  color: var(--charcoal);
+}
+.qcard__tick svg {
+  width: 26px;
+  height: 26px;
+}
+
 /* ==========================================================================
    404
    ========================================================================== */

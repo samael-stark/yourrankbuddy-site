@@ -26,6 +26,9 @@ export function Footer() {
                   <Link to={`/#${n.id}`}>{n.label}</Link>
                 </li>
               ))}
+              <li>
+                <Link to="/#contact">Contact</Link>
+              </li>
             </ul>
           </nav>
 
