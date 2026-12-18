@@ -46,7 +46,6 @@ export function Process() {
                 Six steps from <span className="hl">guesswork</span> to growth.
               </>
             }
-            intro="No mystery, no black box. You always know what I’m working on, why, and what comes next."
           />
         </div>
 

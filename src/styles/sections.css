@@ -150,12 +150,6 @@
   font-size: var(--fs-xs);
   color: var(--muted-strong);
 }
-.hero__visual-note {
-  margin-top: 0.9rem;
-  text-align: center;
-  font-size: var(--fs-xs);
-  color: var(--muted);
-}
 
 /* Hero entrance */
 .js .hero__in {

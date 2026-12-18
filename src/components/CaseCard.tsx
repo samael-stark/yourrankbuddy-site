@@ -61,7 +61,7 @@ export function FeaturedCase({ c }: { c: CaseStudy }) {
               </li>
             ))}
           </ul>
-          <p className="case-feature__note">Site-wide figures for a firm website with many contributors. Context, not a personal claim.</p>
+          <p className="case-feature__note">Site-wide figures for the whole firm website, which has many writers.</p>
         </div>
       )}
     </article>

@@ -7,7 +7,7 @@ export function Stats() {
       <div className="container stats__inner">
         <p className="stats__badge reveal">
           <span className="chip chip--mustard">Top Rated Plus</span>
-          <span>Upwork’s highest freelancer tier. Earned, not bought.</span>
+          <span>Upwork’s highest freelancer tier</span>
         </p>
         <dl className="stats__grid">
           {stats.map((s, i) => (

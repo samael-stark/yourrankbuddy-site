@@ -130,8 +130,7 @@ export function Contact() {
                   Something went wrong. Please email me directly at <a href={`mailto:${site.email}`}>{site.email}</a>.
                 </>
               )}
-              {status === 'idle' && !endpoint && 'Sends via your email app. No tracking, no mailing lists.'}
-              {status === 'idle' && endpoint && 'No tracking, no mailing lists.'}
+              {status === 'idle' && !endpoint && 'Sends via your email app.'}
             </p>
           </form>
         </div>

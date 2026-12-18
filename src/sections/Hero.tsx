@@ -59,7 +59,6 @@ export function Hero() {
 
         <div className="hero__visual hero__in" style={{ ['--i' as string]: 3 }}>
           <SerpVisual />
-          <p className="hero__visual-note">Illustration · the outcome every page is built for</p>
         </div>
       </div>
 

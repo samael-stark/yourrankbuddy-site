@@ -14,7 +14,7 @@ export function Work() {
           split
           title={
             <>
-              Real pages. Real rankings. <span className="hl">No invented numbers.</span>
+              Real pages. <span className="hl">Real rankings.</span>
             </>
           }
           intro="Pages I planned and wrote that hold the top result or a citation inside Google’s AI Overview across SaaS, B2B, ecommerce and local, plus two long-running content engagements."
@@ -23,7 +23,7 @@ export function Work() {
         <div className="wins">
           <div className="wins__head reveal">
             <h3>Page-one wins</h3>
-            <p>Each highlighted result is a page I planned and wrote. Real Google screenshots, captured in 2026. Click any to see it full size.</p>
+            <p>Each highlighted result is a page I planned and wrote. Google screenshots, captured in 2026.</p>
           </div>
           <div className="wins__grid">
             {serpWins.map((w, i) => (
