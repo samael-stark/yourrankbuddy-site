@@ -117,7 +117,7 @@ The mark is in `src/components/Logo.tsx` and `public/favicon/favicon.svg`. If yo
 
 ## Contact card
 
-The contact section is a two-step "Quick question" card: the visitor picks an industry, then leaves their name, email and an optional note. It POSTs to `/api/contact` (`api/contact.js`), a Vercel serverless function that emails you through [Resend](https://resend.com). The free tier covers 3,000 emails a month. The API key lives only on Vercel's servers, never in the browser bundle.
+The contact section is a four-step "Quick question" card: industry, the kind of content needed, when they want to start, then name, email and an optional note. The questions and options are at the top of `src/sections/Contact.tsx`. It POSTs to `/api/contact` (`api/contact.js`), a Vercel serverless function that emails you through [Resend](https://resend.com). The free tier covers 3,000 emails a month. The API key lives only on Vercel's servers, never in the browser bundle.
 
 Set it up once:
 

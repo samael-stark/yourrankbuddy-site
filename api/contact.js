@@ -23,6 +23,8 @@ function clean(value, max, singleLine = true) {
 export function validate(body) {
   const data = {
     industry: clean(body?.industry, 80),
+    needs: clean(body?.needs, 300),
+    timeline: clean(body?.timeline, 60),
     name: clean(body?.name, 100),
     email: clean(body?.email, 200),
     note: clean(body?.note, 2000, false),
@@ -34,13 +36,15 @@ export function validate(body) {
   return { data, errors };
 }
 
-export function buildEmail({ industry, name, email, note }) {
+export function buildEmail({ industry, needs, timeline, name, email, note }) {
   return {
     subject: `New enquiry: ${industry} content, from ${name}`,
     text: [
       'New quick question from yourrankbuddy.com',
       '',
       `Industry: ${industry}`,
+      `Content needed: ${needs || '(not given)'}`,
+      `Start: ${timeline || '(not given)'}`,
       `Name: ${name}`,
       `Email: ${email}`,
       '',
