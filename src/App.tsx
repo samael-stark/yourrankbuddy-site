@@ -11,7 +11,9 @@ import { scrollBehavior } from './utils/motion';
 
 /** Scrolls to the hash target (or top) on navigation and keeps <title>/description in sync. */
 function RouteEffects() {
-  const { pathname, hash } = useLocation();
+  // `key` changes on every navigation, even a click on a link to the URL we're already on
+  // (e.g. pressing "Explore My Work" again after scrolling back up), so the scroll still runs.
+  const { pathname, hash, key } = useLocation();
   useReveal(pathname);
 
   useEffect(() => {
@@ -29,7 +31,7 @@ function RouteEffects() {
       }
     }
     window.scrollTo({ top: 0, behavior: 'instant' });
-  }, [pathname, hash]);
+  }, [pathname, hash, key]);
 
   return null;
 }
