@@ -5,14 +5,12 @@ import { Footer } from './components/Footer';
 import Home from './pages/Home';
 import CaseStudyPage from './pages/CaseStudyPage';
 import NotFound from './pages/NotFound';
-import { useReveal } from './hooks/useReveal';
 import { metaFor } from './utils/seo';
 import { scrollBehavior } from './utils/motion';
 
 /** Scrolls to the hash target (or top) on navigation and keeps <title>/description in sync. */
 function RouteEffects() {
   const { pathname, hash } = useLocation();
-  useReveal(pathname);
 
   useEffect(() => {
     const meta = metaFor(pathname);

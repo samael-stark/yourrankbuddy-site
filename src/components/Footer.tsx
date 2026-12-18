@@ -16,6 +16,7 @@ export function Footer() {
               The independent SEO content practice of Abdul Wahab. SEO writing, content strategy and on-page SEO for SaaS, ecommerce, B2B,
               local and legal brands. You work with me directly.
             </p>
+            <p className="footer__supporting">{site.supporting}</p>
           </div>
 
           <nav className="footer__col" aria-label="Footer">
@@ -53,10 +54,6 @@ export function Footer() {
             </ul>
           </div>
         </div>
-
-        <p className="footer__giant" aria-hidden="true">
-          your<b>rank</b>buddy<span>.</span>
-        </p>
 
         <div className="footer__bottom">
           <p>

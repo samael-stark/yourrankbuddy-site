@@ -46,15 +46,15 @@ export function Contact() {
         <div className="contact__panel">
           <div className="contact__bg texture-grid texture-grid--dark" aria-hidden="true" />
           <div className="contact__copy">
-            <span className="eyebrow reveal">Let’s talk</span>
-            <h2 id="contact-title" className="contact__title reveal">
-              Let’s make your next <span className="contact__win">SEO win</span> happen.
+            <span className="eyebrow">Let’s talk</span>
+            <h2 id="contact-title" className="contact__title">
+              Tell me what you want to rank for.
             </h2>
-            <p className="reveal">
-              Tell me about your business, the searches you want to show up for and what’s getting in the way. I’ll reply within 24
-              hours with honest next steps, even if that means I’m not the right fit.
+            <p>
+              A few lines about your business and the searches you want to show up for is enough. I reply within 24 hours, and if I’m
+              not the right writer for it I’ll say so.
             </p>
-            <ul className="contact__links reveal">
+            <ul className="contact__links">
               <li>
                 <a href={`mailto:${site.email}`}>
                   <Mail aria-hidden="true" />
@@ -85,7 +85,7 @@ export function Contact() {
             </ul>
           </div>
 
-          <form className="form reveal" onSubmit={onSubmit} noValidate={false} aria-describedby="form-note">
+          <form className="form" onSubmit={onSubmit} noValidate={false} aria-describedby="form-note">
             <div className="form__row">
               <label>
                 <span>Your name</span>

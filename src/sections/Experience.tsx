@@ -1,6 +1,6 @@
 import { Award } from 'lucide-react';
 import { SectionHeading } from '../components/SectionHeading';
-import { experience, alsoWorkedWith, certifications } from '../data/content';
+import { experience, alsoWorkedWith, certifications, tools } from '../data/content';
 
 export function Experience() {
   return (
@@ -10,17 +10,13 @@ export function Experience() {
           id="experience-title"
           eyebrow="Experience"
           split
-          title={
-            <>
-              Seven years inside agencies, brands and <span className="hl">client accounts.</span>
-            </>
-          }
-          intro="Full-time strategy work, long-running freelance engagements and a Top Rated Plus Upwork practice, often at the same time."
+          title="Where I’ve worked"
+          intro="I usually run agency work and freelance clients side by side. Right now that’s Cirqley, Pub Labs, the Law Office of Bryan Fagan and my Upwork clients."
         />
 
         <ol className="timeline">
-          {experience.map((r, i) => (
-            <li className="role reveal" key={r.company} style={{ ['--delay' as string]: `${(i % 2) * 80}ms` }}>
+          {experience.map((r) => (
+            <li className="role" key={r.company}>
               <div className="role__when">
                 <span>{r.period}</span>
                 {r.current && (
@@ -54,11 +50,15 @@ export function Experience() {
         </ol>
 
         <div className="experience__extra">
-          <div className="reveal">
+          <div>
             <h3>Also worked with</h3>
             <p>{alsoWorkedWith.join(' · ')}</p>
           </div>
-          <div className="reveal" style={{ ['--delay' as string]: '100ms' }}>
+          <div>
+            <h3>Tools I use every week</h3>
+            <p>{tools.map((t) => t.name).join(' · ')}</p>
+          </div>
+          <div>
             <h3>Certifications</h3>
             <ul className="experience__certs">
               {certifications.map((c) => (

@@ -40,12 +40,11 @@ scripts/
   prerender.mjs       renders each route to HTML, writes sitemap.xml, robots.txt, 404.html
   build-assets.mjs    regenerates favicons, wordmarks and the OG image
 src/
-  components/         Logo, Nav, Footer, Button, Counter, SectionHeading, CaseCard, SerpVisual
-  sections/           Hero, Stats, About, Services, Industries, Work, Process,
-                      Experience, Tools, Testimonials, Contact
+  components/         Logo, Nav, Footer, Button, SectionHeading, CaseCard
+  sections/           Hero, Work, About, Services, Experience, Testimonials, Contact
   pages/              Home, CaseStudyPage, NotFound
   data/               ALL editable content lives here (see below)
-  hooks/              useReveal, useActiveSection, useScrolled
+  hooks/              useActiveSection, useScrolled
   styles/             tokens.css (design system), base, components, layout, sections, case-study
   utils/              seo.ts (titles, descriptions, Open Graph, JSON-LD), motion.ts
   App.tsx, main.tsx, entry-server.tsx
@@ -60,10 +59,10 @@ You never need to touch the layout code to change wording. Everything is in `src
 
 | File | What it controls |
 |---|---|
-| `site.ts` | Domain (`SITE_URL`), name, tagline, **email, LinkedIn, Upwork, portfolio links**, headline stats, nav items |
-| `services.ts` | The 10 service cards (the first one is the large featured card) |
+| `site.ts` | Domain (`SITE_URL`), name, tagline, **email, LinkedIn, Upwork, portfolio links**, nav items |
+| `services.ts` | The services list (the first one is the main service) and the niches line |
 | `caseStudies.ts` | Case studies (each gets its own page) and the "page-level wins" cards |
-| `content.ts` | Experience timeline, process steps, industries copy, tools, testimonials, certifications |
+| `content.ts` | Experience timeline, tools, testimonials, certifications |
 
 Page titles, meta descriptions and structured data are in `src/utils/seo.ts`.
 
@@ -71,9 +70,9 @@ Page titles, meta descriptions and structured data are in `src/utils/seo.ts`.
 
 Edit `site.email` and `site.links` in `src/data/site.ts`. The nav, contact section, footer and structured data all read from there.
 
-### Update stats
+### Update the track record row
 
-Edit `stats` in `src/data/site.ts`. The counters animate to whatever value you set. **Use only figures you can verify** (Upwork profile, Semrush, Search Console).
+Edit the `facts` list in `src/sections/Hero.tsx`. **Use only figures you can verify** (Upwork profile, Semrush, Search Console).
 
 ### Add a case study
 
@@ -196,7 +195,7 @@ Every push to `main` triggers a new production deploy. Pushes to other branches 
 
 - Each route is prerendered with its own `<title>`, meta description, canonical, Open Graph/Twitter tags and JSON-LD (`Person`, `ProfessionalService`, `WebSite` on the homepage; `Article` and `BreadcrumbList` on case studies).
 - `sitemap.xml`, `robots.txt` and a real `404.html` (served with a 404 status by Vercel) are generated on every build.
-- Fonts (Sora and Manrope variable) are self-hosted via Fontsource. There are no third-party scripts, trackers or cookies.
+- Fonts (Newsreader for headings, Manrope for body text, Sora for the logo) are self-hosted via Fontsource. There are no third-party scripts, trackers or cookies.
 - Animations use CSS and IntersectionObserver only and respect `prefers-reduced-motion`. Content is fully visible without JavaScript.
 - PageSpeed scores have **not** been measured yet. Run [PageSpeed Insights](https://pagespeed.web.dev) on the live URL after deploying.
 

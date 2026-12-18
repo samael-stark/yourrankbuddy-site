@@ -4,7 +4,7 @@ import type { CaseStudy, SerpWin } from '../data/caseStudies';
 
 export function FeaturedCase({ c }: { c: CaseStudy }) {
   return (
-    <article className="case-feature reveal">
+    <article className="case-feature">
       <div className="case-feature__copy">
         <p className="case-feature__meta">
           <span className="chip chip--mustard">{c.category}</span>
@@ -70,7 +70,7 @@ export function FeaturedCase({ c }: { c: CaseStudy }) {
 
 export function QuoteCase({ c }: { c: CaseStudy }) {
   return (
-    <article className="case-quote reveal">
+    <article className="case-quote">
       <div className="case-quote__head">
         <p className="case-feature__meta">
           <span className="chip chip--mustard">{c.category}</span>
@@ -99,9 +99,9 @@ export function QuoteCase({ c }: { c: CaseStudy }) {
   );
 }
 
-export function SerpWinCard({ w, index }: { w: SerpWin; index: number }) {
+export function SerpWinCard({ w }: { w: SerpWin }) {
   return (
-    <article className="win reveal" style={{ ['--delay' as string]: `${index * 80}ms` }}>
+    <article className="win">
       <a className="win__shot" href={w.image} target="_blank" rel="noopener" aria-label={`Open full screenshot: ${w.title} for ${w.client}`}>
         <img src={w.thumb} alt={w.alt} width={760} height={475} loading="lazy" decoding="async" />
         <span className="win__zoom" aria-hidden="true">

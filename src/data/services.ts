@@ -1,87 +1,38 @@
-import type { LucideIcon } from 'lucide-react';
-import {
-  Scale,
-  Map,
-  PenLine,
-  ListChecks,
-  Search,
-  MapPin,
-  RefreshCcw,
-  Layers,
-  Sparkles,
-  LayoutTemplate,
-} from 'lucide-react';
-
-export type Service = {
-  title: string;
-  body: string;
-  icon: LucideIcon;
-  points?: string[];
-  featured?: boolean;
-  /** Spans two columns on wide screens (keeps the bento grid even). */
-  wide?: boolean;
-};
+/** What Abdul offers. The first item is the main service and gets the most space. */
+export type Service = { title: string; body: string; includes?: string[] };
 
 export const services: Service[] = [
   {
-    title: 'SEO Content Writing',
-    icon: PenLine,
-    featured: true,
-    body:
-      'Long-form articles, pillar pages, buyer guides and blog programs: researched properly, written for real readers, and built to earn first-page positions and AI Overview citations.',
-    points: [
-      'Blog posts, guides and pillar pages',
-      'Written to search intent, not word count',
-      'On-page SEO built in from the first draft',
-      'Structured to be cited by AI search',
-    ],
+    title: 'SEO content writing',
+    body: 'Most clients hire me for this. I research the topic and the pages already ranking for it, then write the article, guide or pillar page so it answers the search properly and can be quoted by AI Overviews.',
+    includes: ['Blog posts and long-form guides', 'Pillar and cluster pages', 'Buyer guides and comparison pages', 'Service and location pages'],
   },
   {
-    title: 'SEO Content Strategy',
-    icon: Map,
-    body: 'Topic clusters, content roadmaps and briefs that tell every page what job it has to do.',
+    title: 'Content strategy and briefs',
+    body: 'Topic clusters, a publishing roadmap and a brief for every page, so each one has a clear keyword and a clear job.',
   },
   {
-    title: 'Keyword Research & Search Intent',
-    icon: Search,
-    body: 'SERP-led research that separates the keywords you can win from the ones that only look good in a spreadsheet.',
+    title: 'Keyword research',
+    body: 'Keywords sorted by intent and by how realistic they are for your site today.',
   },
   {
-    title: 'On-Page SEO',
-    icon: ListChecks,
-    body: 'Titles, metas, heading structure, internal links, alt text and schema: the details that decide close calls.',
+    title: 'On-page SEO and WordPress',
+    body: 'Titles, metas, headings, internal links, alt text and schema, then formatted and published in WordPress.',
   },
   {
-    title: 'GEO / AEO / AI Search',
-    icon: Sparkles,
-    body: 'Answer-first structure and clear sourcing so AI Overviews and assistants can cite your pages.',
+    title: 'Audits and refreshes',
+    body: 'Finding the pages that slipped, the ones competing with each other, and the ones worth rewriting.',
   },
   {
-    title: 'Content Audits & Refreshes',
-    icon: RefreshCcw,
-    body: 'Find the pages that slipped, the ones competing with each other, and the ones worth rebuilding.',
+    title: 'AI search (GEO / AEO)',
+    body: 'Answer-first structure and clear sourcing, so Google’s AI Overview and assistants like ChatGPT can cite the page.',
   },
-  {
-    title: 'Local SEO & Location Pages',
-    icon: MapPin,
-    body: 'Service-area and city pages with real local substance, not the same page with a new city name.',
-  },
-  {
-    title: 'SaaS & B2B Content',
-    wide: true,
-    icon: Layers,
-    body: 'Comparison, use-case and problem-aware content that reaches buyers while they are still choosing.',
-  },
-  {
-    title: 'Legal & YMYL Content',
-    wide: true,
-    icon: Scale,
-    body: 'Accurate, plain-spoken content for legal, financial and other high-stakes topics, where getting it wrong costs trust.',
-  },
-  {
-    title: 'WordPress Publishing',
-    wide: true,
-    icon: LayoutTemplate,
-    body: 'Formatted, linked and optimized in WordPress, ready to go live, not a Google Doc you still have to fix.',
-  },
+];
+
+/** Niches with a real example behind each. Shown under the services list. */
+export const niches = [
+  { name: 'SaaS & B2B', example: 'Rephrasy, Lexington Creative' },
+  { name: 'Ecommerce', example: 'Kotriton, Rarescents' },
+  { name: 'Local & service businesses', example: 'Zisser Marine Service, Locallockman' },
+  { name: 'Legal & other YMYL topics', example: 'Law Office of Bryan Fagan, Bay Area Bankruptcy Lawyers' },
 ];

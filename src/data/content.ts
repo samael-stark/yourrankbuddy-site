@@ -1,4 +1,4 @@
-/** Experience, process, industries, tools and testimonials. All sourced from the resume and Upwork. */
+/** Experience, tools and testimonials. All sourced from the resume and Upwork. */
 
 export type Role = {
   company: string;
@@ -93,79 +93,6 @@ export const alsoWorkedWith = [
 ];
 
 export const certifications = ['LLM SEO (Udemy)', 'On-Page SEO (Udemy)'];
-
-export const processSteps = [
-  {
-    title: 'Research & Discovery',
-    body: 'Your business, your best clients, your competitors and what people really type before they find you.',
-    output: 'Goals, audience, competitor map',
-  },
-  {
-    title: 'SEO Audit & Opportunity Analysis',
-    body: 'What already ranks, what slipped, what is missing, and where the realistic wins are hiding.',
-    output: 'Gap list, quick wins, risks',
-  },
-  {
-    title: 'Strategy & Planning',
-    body: 'Keywords mapped to pages, pages mapped to intent, all ordered by impact, so nothing gets written without a reason.',
-    output: 'Keyword map, roadmap, briefs',
-  },
-  {
-    title: 'Content Development & Optimization',
-    body: 'Writing that answers the question better than anything else on page one, with on-page SEO built in.',
-    output: 'Publish-ready pages',
-  },
-  {
-    title: 'Implementation',
-    body: 'Formatted and published in WordPress, internally linked, with titles, metas and schema in place.',
-    output: 'Live pages, clean on-page',
-  },
-  {
-    title: 'Monitoring & Continuous Improvement',
-    body: 'Search Console and Semrush tell us what is working. We refresh, expand and re-link based on that.',
-    output: 'Reports, refresh cycle',
-  },
-];
-
-export type Industry = {
-  key: 'saas' | 'ecommerce' | 'local' | 'legal';
-  title: string;
-  lede: string;
-  proof: string;
-  capabilities: string[];
-};
-
-/** Niches Abdul writes for. Order = display order; each card gets its own visual treatment. */
-export const industries: Industry[] = [
-  {
-    key: 'saas',
-    title: 'SaaS & B2B',
-    lede: 'Comparison, use-case and problem-aware content for buyers who are still deciding.',
-    proof: 'Rephrasy’s AI humanizer guide is cited by name in Google’s AI Overview; Lexington Creative ranks first for aviation SEO intent.',
-    capabilities: ['Comparison pages', 'Use-case content', 'Thought leadership', 'Content strategy'],
-  },
-  {
-    key: 'ecommerce',
-    title: 'Ecommerce',
-    lede: 'Buyer guides and category content that answer the question right before someone buys.',
-    proof: 'Kotriton’s paddle board guide holds the top organic spot beneath the AI Overview.',
-    capabilities: ['Buyer guides', 'Category copy', 'Product-led blogs', 'On-page optimization'],
-  },
-  {
-    key: 'local',
-    title: 'Local & service businesses',
-    lede: 'Locally targeted content and service pages that bring nearby customers in.',
-    proof: 'Zisser Marine Service’s battery guide ranks first, above national brands and publishers.',
-    capabilities: ['Service pages', 'Location pages', 'Local keywords', 'Local blog content'],
-  },
-  {
-    key: 'legal',
-    title: 'Legal & regulated',
-    lede: 'Accurate, plain-spoken content for high-stakes topics, where trust matters more than volume.',
-    proof: 'Family law content for one of the largest family law firms in Texas, plus bankruptcy and criminal justice writing.',
-    capabilities: ['Practice area pages', 'Legal blogs', 'YMYL accuracy', 'Location pages'],
-  },
-];
 
 export const tools = [
   { name: 'Google Search Console', short: 'GSC' },
