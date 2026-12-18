@@ -102,12 +102,12 @@ export const processSteps = [
   },
   {
     title: 'SEO Audit & Opportunity Analysis',
-    body: 'What already ranks, what slipped, what is missing, and where the realistic wins are hiding.',
+    body: 'What already ranks, what slipped, what is missing, and where the realistic wins are.',
     output: 'Gap list, quick wins, risks',
   },
   {
     title: 'Strategy & Planning',
-    body: 'Keywords mapped to pages, pages mapped to intent, all ordered by impact, so nothing gets written without a reason.',
+    body: 'Each keyword gets one page and a clear intent, and the list is ordered by likely impact.',
     output: 'Keyword map, roadmap, briefs',
   },
   {
@@ -161,7 +161,7 @@ export const industries: Industry[] = [
   {
     key: 'legal',
     title: 'Legal & regulated',
-    lede: 'Accurate, plain-spoken content for high-stakes topics, where trust matters more than volume.',
+    lede: 'Accurate, plain-spoken content for high-stakes topics, checked line by line.',
     proof: 'Family law content for one of the largest family law firms in Texas, plus bankruptcy and criminal justice writing.',
     capabilities: ['Practice area pages', 'Legal blogs', 'YMYL accuracy', 'Location pages'],
   },

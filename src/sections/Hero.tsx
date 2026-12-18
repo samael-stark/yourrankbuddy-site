@@ -29,7 +29,7 @@ export function Hero() {
 
           <p className="hero__lede hero__in" style={{ ['--i' as string]: 4 }}>
             I research, write and optimize content that earns first-page positions and AI Overview citations for SaaS, ecommerce, B2B,
-            local and legal brands. Research-led, intent-first, and built to bring in the right readers.
+            local and legal brands, from the keyword research to publishing in WordPress.
           </p>
 
           <div className="hero__ctas hero__in" style={{ ['--i' as string]: 5 }}>

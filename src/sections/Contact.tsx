@@ -48,7 +48,7 @@ export function Contact() {
           <div className="contact__copy">
             <span className="eyebrow reveal">Let’s talk</span>
             <h2 id="contact-title" className="contact__title reveal">
-              Let’s make your next <span className="contact__win">SEO win</span> happen.
+              Tell me what you want to <span className="contact__win">rank</span> for.
             </h2>
             <p className="reveal">
               Tell me about your business, the searches you want to show up for and what’s getting in the way. I’ll reply within 24

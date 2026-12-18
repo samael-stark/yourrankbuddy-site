@@ -43,7 +43,7 @@ export function Process() {
             eyebrow="The process"
             title={
               <>
-                Six steps from <span className="hl">guesswork</span> to growth.
+                How a <span className="hl">project</span> runs, step by step.
               </>
             }
           />

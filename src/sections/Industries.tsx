@@ -19,10 +19,10 @@ export function Industries() {
           split
           title={
             <>
-              Different niches. <span className="ital">Same</span> discipline.
+              The niches I <span className="ital">write</span> for most.
             </>
           }
-          intro="The audience changes from one brand to the next. The work doesn’t: find what people search for, then write the page that answers it best."
+          intro="Four kinds of businesses, each with a real client or ranking page behind it."
         />
 
         <div className="ind">

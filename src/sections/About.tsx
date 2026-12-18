@@ -9,7 +9,7 @@ export function About() {
         <div className="about__side">
           <span className="eyebrow reveal">About</span>
           <h2 id="about-title" className="about__title reveal" style={{ ['--delay' as string]: '80ms' }}>
-            SEO isn’t a word count. It’s knowing what the searcher needs, and building the page that answers it best.
+            Good SEO content starts with what the searcher needs, then answers it better than the pages already ranking.
           </h2>
 
           <aside className="about__card reveal" style={{ ['--delay' as string]: '160ms' }} aria-label="Quick facts">
@@ -53,15 +53,14 @@ export function About() {
             AI Overview cites by name for a SaaS tool. Today I lead content strategy at Cirqley, a multi-industry digital marketing agency.
           </p>
           <p className="reveal">
-            The niche changes; the problem doesn’t. SaaS, ecommerce, B2B, local services, legal: every brand needs to work out what people
-            actually search for, then publish pages that deserve to rank for it. Regulated topics like law and finance taught me to be
-            accurate first.
+            I write for SaaS, ecommerce, B2B, local and legal brands. In each case the job is to work out what people actually search
+            for, then publish pages that deserve to rank for it. Writing about law and finance taught me to check every claim.
           </p>
           <div className="about__approach reveal">
             <h3>How I approach it</h3>
             <ol>
               <li>
-                <span>01</span>Start from search intent, not a keyword list.
+                <span>01</span>Work out what the searcher is trying to do, then pick keywords.
               </li>
               <li>
                 <span>02</span>Map each keyword to a page that can realistically win.
@@ -75,7 +74,7 @@ export function About() {
             </ol>
           </div>
           <p className="reveal">
-            The goal is never traffic for its own sake. It’s visibility for the searches that turn into consultations, sign-ups and calls.
+            What I track is visibility for the searches that turn into consultations, sign-ups and calls.
           </p>
           <Link to="/#experience" className="link about__link reveal">
             See my experience <ArrowRight aria-hidden="true" />

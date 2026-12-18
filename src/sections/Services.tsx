@@ -14,10 +14,10 @@ export function Services() {
           split
           title={
             <>
-              Ten ways I help you <span className="hl">rank</span>, and one I’m known for.
+              Ten services, with <span className="hl">writing</span> at the center.
             </>
           }
-          intro="Every service connects back to the same thing: pages that match search intent, rank for the right queries and bring in the right people."
+          intro="Most clients hire me to write. The strategy, research and on-page work are there when a project needs them."
         />
 
         <div className="services__grid">
