@@ -56,7 +56,8 @@ const website = {
   '@type': 'WebSite',
   '@id': `${SITE_URL}/#website`,
   name: site.brand,
-  url: SITE_URL,
+  alternateName: ['Your Rank Buddy', 'yourrankbuddy.com'],
+  url: `${SITE_URL}/`,
   publisher: { '@id': `${SITE_URL}/#abdul-wahab` },
 };
 
