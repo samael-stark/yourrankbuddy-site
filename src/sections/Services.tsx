@@ -1,8 +1,10 @@
+import { Check } from 'lucide-react';
 import { SectionHeading } from '../components/SectionHeading';
-import { services, niches } from '../data/services';
+import { services } from '../data/services';
 
 export function Services() {
-  const [main, ...rest] = services;
+  const [featured, ...rest] = services;
+  const FIcon = featured.icon;
   return (
     <section id="services" className="section section--paper services" aria-labelledby="services-title">
       <div className="container">
@@ -10,42 +12,52 @@ export function Services() {
           id="services-title"
           eyebrow="Services"
           split
-          title="What I do"
-          intro="Writing is the core of the work. Strategy, research and on-page SEO are there when you need them, and they all feed the same pages."
+          title={
+            <>
+              Ten ways I help you <span className="hl">rank</span>, and one I’m known for.
+            </>
+          }
+          intro="Every service connects back to the same thing: pages that match search intent, rank for the right queries and bring in the right people."
         />
 
-        <div className="svc-main">
-          <h3>{main.title}</h3>
-          <p>{main.body}</p>
-          <ul>
-            {main.includes?.map((x) => (
-              <li key={x}>{x}</li>
-            ))}
-          </ul>
-        </div>
-
-        <ol className="svc-list">
-          {rest.map((s, i) => (
-            <li key={s.title}>
-              <span className="svc-list__n" aria-hidden="true">
-                {i + 2}
+        <div className="services__grid">
+          <article className="svc svc--featured reveal">
+            <div className="svc__top">
+              <span className="svc__icon">
+                <FIcon aria-hidden="true" />
               </span>
-              <h3>{s.title}</h3>
-              <p>{s.body}</p>
-            </li>
-          ))}
-        </ol>
+              <span className="chip chip--mustard">What I’m known for</span>
+            </div>
+            <h3>{featured.title}</h3>
+            <p>{featured.body}</p>
+            <ul className="svc__points">
+              {featured.points?.map((p) => (
+                <li key={p}>
+                  <Check aria-hidden="true" />
+                  {p}
+                </li>
+              ))}
+            </ul>
+            <span className="svc__num" aria-hidden="true">
+              01
+            </span>
+          </article>
 
-        <div className="niches">
-          <h3>Niches I write for</h3>
-          <ul>
-            {niches.map((n) => (
-              <li key={n.name}>
-                <strong>{n.name}</strong>
-                <span>{n.example}</span>
-              </li>
-            ))}
-          </ul>
+          {rest.map((s, i) => {
+            const Icon = s.icon;
+            return (
+              <article className={`svc reveal ${s.wide ? 'svc--wide' : ''}`} key={s.title} style={{ ['--delay' as string]: `${(i % 3) * 70}ms` }}>
+                <span className="svc__icon">
+                  <Icon aria-hidden="true" />
+                </span>
+                <h3>{s.title}</h3>
+                <p>{s.body}</p>
+                <span className="svc__num" aria-hidden="true">
+                  {String(i + 2).padStart(2, '0')}
+                </span>
+              </article>
+            );
+          })}
         </div>
       </div>
     </section>

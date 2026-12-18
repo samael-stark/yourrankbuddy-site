@@ -71,7 +71,7 @@ export default function CaseStudyPage() {
         </aside>
 
         <div className="cs__content">
-          <section id="overview" className="cs__block">
+          <section id="overview" className="cs__block reveal">
             <h2><span>01</span> Overview</h2>
             {c.overview.map((p) => <p key={p}>{p}</p>)}
             {c.practiceAreas && (
@@ -81,12 +81,12 @@ export default function CaseStudyPage() {
             )}
           </section>
 
-          <section id="challenge" className="cs__block">
+          <section id="challenge" className="cs__block reveal">
             <h2><span>02</span> The challenge</h2>
             {c.challenge.map((p) => <p key={p}>{p}</p>)}
           </section>
 
-          <section id="approach" className="cs__block">
+          <section id="approach" className="cs__block reveal">
             <h2><span>03</span> What I did</h2>
             <ol className="cs__actions">
               {c.actions.map((a, i) => (
@@ -98,7 +98,7 @@ export default function CaseStudyPage() {
             </ol>
           </section>
 
-          <section id="results" className="cs__block">
+          <section id="results" className="cs__block reveal">
             <h2><span>04</span> {c.metrics ? 'Results & context' : 'Outcome'}</h2>
             {c.metrics && (
               <>

@@ -186,7 +186,7 @@
   padding: 0.85rem 0;
   font-family: var(--font-display);
   font-size: clamp(1.75rem, 1.2rem + 3vw, 2.6rem);
-  letter-spacing: -0.015em;
+  letter-spacing: -0.04em;
   font-weight: 500;
   transition:
     color var(--dur-fast),
@@ -213,6 +213,46 @@
   align-items: center;
   justify-content: space-between;
   color: var(--stone);
+}
+
+/* ==========================================================================
+   Marquee band
+   ========================================================================== */
+.marquee {
+  position: relative;
+  overflow: hidden;
+  border-block: 1px solid var(--charcoal);
+  background: var(--mustard);
+  color: var(--charcoal);
+  padding-block: 0.95rem;
+}
+.marquee__track {
+  display: flex;
+  width: max-content;
+  animation: marquee 38s linear infinite;
+}
+.marquee:hover .marquee__track {
+  animation-play-state: paused;
+}
+.marquee__group {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  padding-right: 1.6rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.05rem, 0.9rem + 0.7vw, 1.45rem);
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+}
+.marquee__star {
+  font-style: normal;
+  font-size: 0.75em;
+}
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
 }
 
 /* ==========================================================================
@@ -267,6 +307,28 @@
   width: 14px;
   height: 14px;
 }
+.footer__giant {
+  margin: clamp(3rem, 2rem + 4vw, 5rem) 0 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-giant);
+  font-weight: 300;
+  letter-spacing: -0.065em;
+  line-height: 0.8;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(246, 241, 231, 0.22);
+  white-space: nowrap;
+  user-select: none;
+}
+.footer__giant b {
+  font-weight: 700;
+  color: var(--ivory);
+  -webkit-text-stroke: 0;
+  opacity: 0.94;
+}
+.footer__giant span {
+  color: var(--mustard);
+  -webkit-text-stroke: 0;
+}
 .footer__bottom {
   display: flex;
   flex-wrap: wrap;
@@ -307,12 +369,4 @@
 }
 .footer__top-btn:hover svg {
   transform: translateY(-3px);
-}
-
-.footer__supporting {
-  margin-top: 1rem;
-  font-family: var(--font-display);
-  font-style: italic;
-  font-size: var(--fs-lg);
-  color: var(--mustard);
 }

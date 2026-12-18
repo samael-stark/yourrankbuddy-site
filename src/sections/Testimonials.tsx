@@ -10,10 +10,14 @@ export function Testimonials() {
         <SectionHeading
           id="testimonials-title"
           eyebrow="Client words"
-          title="4.9 out of 5 from 52 Upwork reviews"
+          title={
+            <>
+              4.9 out of 5, <span className="ital">across 52</span> reviews.
+            </>
+          }
           intro={
             <>
-              Three excerpts from finished contracts, quoted as written. The rest are on{' '}
+              A few from completed Upwork contracts. The rest are on{' '}
               <a className="link" href={site.links.upwork} target="_blank" rel="noopener noreferrer">
                 my Upwork profile
               </a>
@@ -23,7 +27,7 @@ export function Testimonials() {
         />
         <div className="tst">
           {testimonials.map((t, i) => (
-            <figure className={`tst__card ${i === 0 ? 'tst__card--lead' : ''}`} key={t.author}>
+            <figure className={`tst__card ${i === 0 ? 'tst__card--lead' : ''} reveal`} key={t.author} style={{ ['--delay' as string]: `${i * 90}ms` }}>
               <div className="tst__stars" aria-label="5 out of 5 stars">
                 {Array.from({ length: 5 }).map((_, k) => (
                   <Star key={k} aria-hidden="true" />
