@@ -1,9 +1,19 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
-import { ArrowLeft, ArrowRight, ArrowUpRight, Check, Send } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ArrowUpRight, Check, Mail, Send } from 'lucide-react';
 import { site } from '../data/site';
 
 /** Industries offered in step 1. "Something else" reveals a short text field. */
-const industries = ['SaaS / B2B', 'Ecommerce', 'Local business', 'Legal', 'Healthcare', 'Real estate', 'Something else'];
+const industries = [
+  'SaaS / B2B',
+  'Ecommerce',
+  'Local business',
+  'Legal',
+  'Healthcare',
+  'Real estate',
+  'Finance',
+  'Marketing agency',
+  'Something else',
+];
 const OTHER = 'Something else';
 
 type Step = 1 | 2 | 'done';
@@ -85,6 +95,15 @@ export function Contact() {
               that means I’m not the right fit.
             </p>
             <ul className="contact__links reveal">
+              <li>
+                <a href={`mailto:${site.email}`}>
+                  <Mail aria-hidden="true" />
+                  <span>
+                    <small>Email</small>
+                    {site.email}
+                  </span>
+                </a>
+              </li>
               <li>
                 <a href={site.links.linkedin} target="_blank" rel="noopener noreferrer">
                   <span className="contact__glyph" aria-hidden="true">in</span>

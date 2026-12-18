@@ -28,7 +28,7 @@ const fontCss = `
 @font-face{font-family:Manrope;src:url(${font('manrope', 'manrope-latin-wght-normal.woff2')}) format('woff2');font-weight:200 800}
 *{margin:0;box-sizing:border-box}html,body{overflow:hidden}`;
 const mark = (tile, ink) =>
-  `<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="13" fill="${tile}"/><path d="M14 13.5 24 25.5V36" fill="none" stroke="${ink}" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 25.5 33.2 14.6" fill="none" stroke="#D6A943" stroke-width="4.6" stroke-linecap="round"/><circle cx="35.4" cy="11.9" r="3.5" fill="#D6A943"/></svg>`;
+  `<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="13" fill="${tile}"/><path d="M14 13.6 23.7 25.6V36.4" fill="none" stroke="${ink}" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M23.7 25.6 33.46 13.88" fill="none" stroke="#D6A943" stroke-width="4.6" stroke-linecap="round"/><path d="M38.2 8.2 30.16 11.13 36.76 16.63Z" fill="#D6A943" stroke="#D6A943" stroke-width="0.8" stroke-linejoin="round"/></svg>`;
 
 const tmp = resolve(tmpdir(), 'yrb-assets');
 mkdirSync(tmp, { recursive: true });
